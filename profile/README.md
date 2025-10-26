@@ -1,4 +1,4 @@
-# Bienvenidos a opso
+# Bienvenid@ a opso
 
 El mejor club de open-source en Panamá ;)
 
